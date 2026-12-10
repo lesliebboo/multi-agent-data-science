@@ -30,6 +30,10 @@ An end-to-end data-science project built on two ideas from the assignment:
 The agents **advise and explore only**. All modeling is deterministic
 sklearn code in `notebooks/titanic_e2e.ipynb`, verified independently.
 
+## Explainer video
+
+[Watch the walkthrough (~10 min)](https://youtu.be/K0y0s8ZcqfU)
+
 ## Repo layout
 
 ```text
